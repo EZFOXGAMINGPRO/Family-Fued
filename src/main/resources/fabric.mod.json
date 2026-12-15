@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "familyfeud",
+  "version": "${version}",
+  "name": "Astral Feud",
+  "description": "Host a Family Feud style game show in Minecraft with commands, strikes, buzzers and team scores.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.familyfeud.FamilyFeudMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
